@@ -6,7 +6,7 @@ It calls the [GetYouTubeTranscript](https://getyoutubetranscript.com) API, which
 
 ## What you need
 
-A GetYouTubeTranscript API key. Create one at [getyoutubetranscript.com/developers](https://getyoutubetranscript.com/developers): the free tier needs no card. Each successful transcript uses 1 credit, and failed requests are not charged. Paid plans start at $5 per 1,000 requests.
+A GetYouTubeTranscript API key. Create one at [getyoutubetranscript.com/developers](https://getyoutubetranscript.com/developers). Each successful transcript uses 1 credit, and failed requests are not charged. See [pricing](https://getyoutubetranscript.com/pricing) for plans and credits.
 
 The actor itself only makes one HTTP call per video, so Apify compute usage is tiny.
 
